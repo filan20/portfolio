@@ -122,7 +122,7 @@ export const App = () => {
   return (
     <div 
       ref={containerRef}
-      className="relative w-screen h-screen min-h-screen overflow-hidden bg-slate-950 font-sans select-none"
+      className="relative w-full min-h-screen lg:h-screen lg:overflow-hidden bg-slate-950 font-sans select-none"
     >
       {/* Scanline overlay for cyber/retro screen effect */}
       <div className="scanlines absolute inset-0 z-20 pointer-events-none"></div>
