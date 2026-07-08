@@ -160,7 +160,7 @@ export const App = () => {
       {/* Main Container */}
       {isMobile ? (
         // Mobile Viewport Scrollable Grid
-        <main className="w-full h-[calc(100vh-80px)] overflow-y-auto p-4 flex flex-col gap-6 pb-20 relative z-10">
+        <main className="w-full p-4 space-y-6 pb-24 relative z-10">
           {/* Identity Info Card */}
           <div className="glass-panel rounded-lg overflow-hidden border border-slate-700/50 p-5 flex flex-col gap-4">
             <div className="flex items-center gap-4 border-b border-slate-800 pb-3">
