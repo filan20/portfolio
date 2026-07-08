@@ -14,12 +14,12 @@ export const portfolioData = {
   },
   
   skills: [
-    { name: "PHP (Laravel / CodeIgniter 3)", category: "Development", level: "Expert" },
-    { name: "MySQL & Database Architecture", category: "Data", level: "Expert" },
+    { name: "PHP, Go, Java, Python (also the framework)", category: "Development", level: "Expert" },
+    { name: "MySQL, Postgres, MongoDB", category: "Data", level: "Expert" },
     { name: "Ubuntu Linux & Docker", category: "Infrastructure", level: "Advanced" },
     { name: "Cyber Security & Ethical Hacking", category: "Security", level: "Advanced" },
-    { name: "Systematic Literature Review (SLR)", category: "Research", level: "Advanced" },
-    { name: "R & Biblioshiny", category: "Research", level: "Intermediate" }
+    { name: "Network Configuration & Administration", category: "Research", level: "Advanced" },
+    { name: "Automated and Manual QA Tools", category: "Research", level: "Intermediate" }
   ],
   
   projects: [
