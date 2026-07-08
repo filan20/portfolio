@@ -57,7 +57,7 @@ export const App = () => {
   // Monitor screen size for responsiveness
   useEffect(() => {
     const handleResize = () => {
-      setIsMobile(window.innerWidth < 1024);
+      setIsMobile(window.innerWidth < 1280);
     };
     handleResize();
     window.addEventListener('resize', handleResize);
@@ -122,7 +122,7 @@ export const App = () => {
   return (
     <div 
       ref={containerRef}
-      className="relative w-full min-h-screen lg:h-screen lg:overflow-hidden bg-slate-950 font-sans select-none"
+      className="relative w-full min-h-screen xl:h-screen xl:overflow-hidden bg-slate-950 font-sans select-none"
     >
       {/* Scanline overlay for cyber/retro screen effect */}
       <div className="scanlines absolute inset-0 z-20 pointer-events-none"></div>
@@ -133,9 +133,9 @@ export const App = () => {
       
       {/* Interactive Canvas Background */}
       <BackgroundCanvas gravityActive={gravityActive} speedMultiplier={speedMultiplier} />
-
+ 
       {/* Cyber Header Logo & Terminal Title */}
-      <header className="absolute top-4 left-6 z-30 pointer-events-auto hidden lg:flex items-center gap-3 font-mono">
+      <header className="absolute top-4 left-6 z-30 pointer-events-auto hidden xl:flex items-center gap-3 font-mono">
         <div className="relative flex items-center justify-center w-8 h-8 rounded border border-brand-cyan/40 bg-slate-900/80">
           <div className="w-2.5 h-2.5 rounded-full bg-brand-cyan animate-ping absolute"></div>
           <Lock className="w-4 h-4 text-brand-cyan relative z-10" />
@@ -145,9 +145,9 @@ export const App = () => {
           <span className="text-[10px] text-brand-cyan/70 font-mono tracking-widest uppercase">Portfolio</span>
         </div>
       </header>
-
+ 
       {/* Mobile Title Header */}
-      <header className="block lg:hidden w-full p-6 text-center border-b border-slate-800 bg-slate-950/80 backdrop-blur-md relative z-30">
+      <header className="block xl:hidden w-full p-6 text-center border-b border-slate-800 bg-slate-950/80 backdrop-blur-md relative z-30">
         <div className="flex justify-center items-center gap-2 mb-1">
           <Lock className="w-5 h-5 text-brand-cyan" />
           <h1 className="text-lg font-mono font-bold text-slate-100 uppercase tracking-widest">
@@ -694,7 +694,7 @@ export const App = () => {
       )}
 
       {/* Cyber Grid Coordinates / Ambient HUD Overlay */}
-      <footer className="absolute bottom-4 left-6 z-30 font-mono text-[10px] text-slate-500 hidden lg:flex flex-col text-left select-none">
+      <footer className="absolute bottom-4 left-6 z-30 font-mono text-[10px] text-slate-500 hidden xl:flex flex-col text-left select-none">
         <span>WORK ENVR: DEVELOPMENT NODE 42-A</span>
         <span>LATENCY: 12ms | PACKETLOSS: 0.0%</span>
       </footer>
@@ -721,7 +721,7 @@ export const App = () => {
       )}
 
       {/* Global CSS configuration and overlay logs */}
-      <div className="absolute bottom-4 right-6 z-30 font-mono text-[10px] text-slate-500 text-right hidden lg:block select-none">
+      <div className="absolute bottom-4 right-6 z-30 font-mono text-[10px] text-slate-500 text-right hidden xl:block select-none">
         <span>© {new Date().getFullYear()} FILAN FIRMANSYAH</span>
         <br />
         <span className="text-brand-cyan/60 uppercase">COMPUTE CORE: ONLINE</span>
