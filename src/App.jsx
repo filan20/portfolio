@@ -154,7 +154,7 @@ export const App = () => {
             {portfolioData.profile.name}
           </h1>
         </div>
-        <p className="text-xs text-brand-cyan tracking-wider font-mono uppercase">{portfolioData.profile.title}</p>
+        <p className="text-xs text-brand-cyan tracking-wider font-mono uppercase font-semibold">Portfolio</p>
       </header>
 
       {/* Main Container */}
